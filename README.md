@@ -28,3 +28,7 @@ primes one per line. Writing all 1e9 primes produces ~11.4 GB of text.
 
 Sieving to 2.28e10 takes ~1.7 s on 4 cores (~6.5 s single-threaded) on a
 2.8 GHz Xeon.
+
+## Manifesto
+
+I build every project by the principles in my personal manifesto on privacy, freedom, transparency and authenticity. I publish this code in the open so anyone can read, check and build on it. Read the full text in [MANIFESTO.md](MANIFESTO.md) or at [bradploeger.com/manifesto](https://bradploeger.com/manifesto/).
